@@ -2,9 +2,10 @@
 
 # 🗺️ WorldMapApp
 
-**Explore the world — an interactive map of countries, capitals, flags, and geography.**
+**Explore an interactive world map — countries, capitals, flags, and geography.**
 
-[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/worldmapapp/id6760676198](https://apps.apple.com/app/worldmapapp/id6760676198)
+[![Download on the App Store](https://img.shields.io/badge/Download-App%20Store-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6760676198)
+[![Platform](https://img.shields.io/badge/platform-iOS-black?logo=apple)](https://luminadevapps.com)
 [![Website](https://img.shields.io/badge/website-luminadevapps.com-1575F9)](https://luminadevapps.com)
 
 Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Canada
@@ -15,11 +16,18 @@ Made by [**Lumina Dev Apps**](https://luminadevapps.com) · Oshawa, Ontario, Can
 
 ## Overview
 
-Explore the world — an interactive map of countries, capitals, flags, and geography.
+Explore an interactive world map — countries, capitals, flags, and geography.
+
+## ✨ Features
+
+- Interactive world map
+- Countries, capitals & flags
+- Geography facts
+- Learning quizzes
 
 ## 📲 Download
 
-[Download on the App Store](https://apps.apple.com/app/worldmapapp/id6760676198](https://apps.apple.com/app/worldmapapp/id6760676198) — per-country links below.
+[Download on the App Store](https://apps.apple.com/app/id6760676198) — per-country links below.
 
 ## 💬 Support
 
